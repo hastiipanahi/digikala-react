@@ -8,10 +8,10 @@ const Zed = () => {
   const fetchZed = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/zed",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setZed(res));
+      dispatch(setZed(res.zed));
     } catch (error) {
       console.log(error.message);
     }

@@ -8,10 +8,10 @@ const Toeter = () => {
   const fetchToeter = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/toeter",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setToeter(res));
+      dispatch(setToeter(res.toeter));
     } catch (error) {
       console.log(error.message);
     }

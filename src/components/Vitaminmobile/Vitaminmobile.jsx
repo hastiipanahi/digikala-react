@@ -20,10 +20,10 @@ const Vitaminmobile = () => {
   const fetchVitaminmobile = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/vitaminmobile",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setVitaminmobile(res));
+      dispatch(setVitaminmobile(res.vitaminmobile));
     } catch (error) {
       console.log(error.message);
     }

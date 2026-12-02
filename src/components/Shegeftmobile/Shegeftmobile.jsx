@@ -23,10 +23,10 @@ const Shegeftmobile = () => {
   const fetchShegeftmobile = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/shegeftmobile",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setShegeftmobile(res));
+      dispatch(setShegeftmobile(res.shegeftmobile));
     } catch (error) {
       console.log(error.message);
     }

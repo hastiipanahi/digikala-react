@@ -8,10 +8,10 @@ const Final = () => {
   const fetchFinal = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/final",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setFinal(res));
+      dispatch(setFinal(res.final));
     } catch (error) {
       console.log(error.message);
     }

@@ -8,10 +8,10 @@ const Logo = () => {
   const fetchLogo = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/logo",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setLogo(res));
+      dispatch(setLogo(res.logo));
     } catch (error) {
       console.log(error.message);
     }

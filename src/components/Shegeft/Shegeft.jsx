@@ -21,10 +21,10 @@ const Shegeft = () => {
   const fetchShegeft = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/shegeft",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setShegeft(res));
+      dispatch(setShegeft(res.shegeft));
     } catch (error) {
       console.log(error.message);
     }

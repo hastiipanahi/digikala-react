@@ -20,10 +20,10 @@ const Product = () => {
   const fetchProduct = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/product",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setProduct(res));
+      dispatch(setProduct(res.product));
     } catch (error) {
       console.log(error.message);
     }

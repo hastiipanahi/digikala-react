@@ -19,10 +19,10 @@ const Slider = () => {
   const fetchSlider = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/slider",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setSlider(res));
+      dispatch(setSlider(res.slider));
     } catch (error) {
       console.log(error.messae);
     }

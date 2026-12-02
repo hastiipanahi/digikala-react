@@ -8,10 +8,10 @@ const Finalmobile = () => {
   const fetchFinalmobile = async () => {
     try {
       const data = await fetch(
-        "https://hastiipanahi.github.io/digikala-react/db.json/finalmobile",
+        "https://hastiipanahi.github.io/digikala-react/db.json",
       );
       const res = await data.json();
-      dispatch(setFinalmobile(res));
+      dispatch(setFinalmobile(res.finalmobile));
     } catch (error) {
       console.log(error.message);
     }
